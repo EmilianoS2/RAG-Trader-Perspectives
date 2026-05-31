@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated data (vector store + metadata db, regenerable from ingestion)
+data/
+strategy-lens/data/
+
+# Source PDFs (copyrighted books — not redistributed)
+strategy-lens/documents/
+
+# Nested/unrelated project
+tradingview-mcp/
+
+# Personal
+learnv2.md
+
+# Editor
+.vscode/
+
+# Node
+node_modules/
